@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>DevClub Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1 class="logo">PrimeTech</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Produtos</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+    <div class="list">
+
+        <!-- Slide 1 -->
+        <div class="item active">
+            <div class="product-wrapper">
+                <button class="arrow-btn left" id="prev">‹</button>
+
+                <div class="product-img">
+                    <img src="./img/devclub-store — ImgBB_files/apple-watch.png" alt="Apple Watch">
+                </div>
+
+                <button class="arrow-btn right" id="next">›</button>
+            </div>
+
+            <div class="content">
+                <p class="product-tag">Novo Lançamento</p>
+                <h2 class="product-name">Apple Watch Series</h2>
+                <p class="description">
+                    O smartwatch mais avançado do mercado. Monitoramento completo de saúde, GPS integrado, tela AMOLED de alta resolução e bateria de longa duração.
+                </p>
+                <button class="btn">Saiba Mais</button>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="item">
+            <div class="product-wrapper">
+                <button class="arrow-btn left" id="prev">‹</button>
+
+                <div class="product-img">
+                    <img src="./img/devclub-store — ImgBB_files/air-pods.png" alt="AirPods Max">
+                </div>
+
+                <button class="arrow-btn right" id="next">›</button>
+            </div>
+
+            <div class="content">
+                <p class="product-tag">Som Premium</p>
+                <h2 class="product-name">AirPods Max</h2>
+                <p class="description">
+                    Experimente o som em sua forma mais pura. Cancelamento de ruído adaptativo, qualidade de áudio excepcional e design ergonômico.
+                </p>
+                <button class="btn">Saiba Mais</button>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="item">
+            <div class="product-wrapper">
+                <button class="arrow-btn left" id="prev">‹</button>
+
+                <div class="product-img">
+                    <img src="./img/devclub-store — ImgBB_files/vision-pro.png" alt="Vision Pro">
+                </div>
+
+                <button class="arrow-btn right" id="next">›</button>
+            </div>
+
+            <div class="content">
+                <p class="product-tag">Alta Performance</p>
+                <h2 class="product-name">Vision Pro</h2>
+                <p class="description">
+                    Realidade aumentada imersiva com o Apple Vision Pro. Tecnologia de ponta para uma experiência visual revolucionária.
+                </p>
+                <button class="btn">Saiba Mais</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="indicators">
+        <span class="number">01</span>
+        <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
